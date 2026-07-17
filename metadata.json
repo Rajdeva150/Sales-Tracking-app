@@ -1,0 +1,6 @@
+{
+  "name": "Tata Ace Vegetables",
+  "description": "Tata Ace Vegetables Sales, Stock, Expenses, and Profit Tracker with billing and WhatsApp receipt sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
