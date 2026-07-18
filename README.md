@@ -18,12 +18,6 @@ VKS Vegetables helps a mobile vegetable seller manage daily stock, billing, and 
 - 💸 **Expense & Waste Tracking** – Log daily expenses and spoiled/wasted stock
 - 🌅🌇 **Shift-based Profit Filter** – View profit separately for Morning & Evening shifts
 - 📲 **WhatsApp Bill Sharing** – Share customer bills directly via WhatsApp
-- 🕘 **Customer Purchase History** – Track repeat customers and their past orders
-- 🛒 **Public Shop (Firebase)** – Customers can browse live stock, add to cart, checkout with GPS location, and pay via UPI or Cash on Delivery
-- 🔐 **Admin Panel** – Admin-only tabs protected with Firebase Authentication
-
----
-
 ## 🛠️ Tech Stack
 
 - HTML / CSS / JavaScript (Single-file app)
