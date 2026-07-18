@@ -1,21 +1,73 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🥬 VKS Vegetables – Sales & Stock Management App
 
-# Run and deploy your AI Studio app
+A lightweight, all-in-one **vegetable sales tracking app** built for mobile vegetable vendors running a Tata Ace vehicle business. Built as a single-page web app (HTML/JS/CSS) and packaged into an APK using **Google AI Studio**.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/afcd07b6-3a91-44f5-bde2-a81d6b6455e1
+## 📱 About
 
-## Run Locally
+VKS Vegetables helps a mobile vegetable seller manage daily stock, billing, and profit — right from their phone, no internet or paper notebook needed for the core features.
 
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
+---
 
+## ✨ Features
 
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
+- 📦 **Stock Management** – Add, update, and track vegetable stock with automatic deduction on every sale
+- 🧾 **Dual Customer Billing** – Handle two customer bills at once for faster service
+- 🎨 **Color-coded Stock Indicators** – Instantly see what's low, medium, or well-stocked
+- 💸 **Expense & Waste Tracking** – Log daily expenses and spoiled/wasted stock
+- 🌅🌇 **Shift-based Profit Filter** – View profit separately for Morning & Evening shifts
+- 📲 **WhatsApp Bill Sharing** – Share customer bills directly via WhatsApp
+- 🕘 **Customer Purchase History** – Track repeat customers and their past orders
+- 🛒 **Public Shop (Firebase)** – Customers can browse live stock, add to cart, checkout with GPS location, and pay via UPI or Cash on Delivery
+- 🔐 **Admin Panel** – Admin-only tabs protected with Firebase Authentication
+
+---
+
+## 🛠️ Tech Stack
+
+- HTML / CSS / JavaScript (Single-file app)
+- Firebase (Firestore + Authentication) – for the public shop
+- Built & packaged into APK using **Google AI Studio**
+
+---
+
+## 🚀 Getting Started
+
+1. Clone this repo
+   ```bash
+   git clone https://github.com/<your-username>/vks-vegetables.git
+   ```
+2. Open `veg_sales_app.html` in a browser, or
+3. Install the APK on your Android device (see [Releases](../../releases))
+
+---
+
+## 📸 Screenshots
+
+*(Add app screenshots here)*
+
+---
+
+## ❤️ Support / Donate
+
+If this app helped you manage your vegetable business better, consider supporting its development 🙏
+
+**UPI ID:** `rajdeva140@okhdfcbank`
+
+[![Donate via UPI](https://img.shields.io/badge/Donate-UPI-brightgreen?style=for-the-badge&logo=googlepay)](upi://pay?pa=rajdeva140@okhdfcbank&pn=VKS%20Vegetables&cu=INR)
+
+> Scan the UPI ID above using any UPI app (GPay, PhonePe, Paytm) or tap the button on mobile.
+
+---
+
+## 👤 Author
+
+**Devarasu** – VKS Vegetables
+Built with ❤️ for small vegetable vendors.
+
+---
+
+## 📄 License
+
+This project is open for personal and educational use.
