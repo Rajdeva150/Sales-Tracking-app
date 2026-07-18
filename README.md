@@ -43,12 +43,6 @@ VKS Vegetables helps a mobile vegetable seller manage daily stock, billing, and 
 
 ---
 
-## 📸 Screenshots
-
-*(Add app screenshots here)*
-
----
-
 ## ❤️ Support / Donate
 
 If this app helped you manage your vegetable business better, consider supporting its development 🙏
